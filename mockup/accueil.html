@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr Chaimae Al-Idrissi — Médecine Esthétique & Lasers Médicaux à Larache</title>
+  <meta name="description" content="Cabinet de médecine esthétique, lasers médicaux et nutrition à Larache. Épilation laser, laser CO2, CoolPeel, HIFU, injections, peelings et PRP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#3B2431',
+            plum: '#6E3A57',
+            mauve: '#9E5A7C',
+            rose: '#C98AA6',
+            blush: '#F6E7EE',
+            petal: '#FBF3F6',
+            cream: '#FFFCFA',
+            gold: '#B08D4C',
+            goldlight: '#D8BD84',
+            wa: '#1FA855',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['Jost', 'system-ui', 'sans-serif'],
+            script: ['"Pinyon Script"', 'cursive'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body { font-family: Jost, system-ui, sans-serif; }
+    .dots {
+      background-image: radial-gradient(rgba(158, 90, 124, .16) 1.6px, transparent 1.7px);
+      background-size: 22px 22px;
+    }
+    .dots-light {
+      background-image: radial-gradient(rgba(255, 255, 255, .14) 1.6px, transparent 1.7px);
+      background-size: 22px 22px;
+    }
+    .gold-text {
+      background: linear-gradient(120deg, #8F6D33, #D8BD84 45%, #A9823F 70%, #D8BD84);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .eyebrow { letter-spacing: .28em; font-size: .72rem; text-transform: uppercase; font-weight: 500; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-plus { transform: rotate(45deg); }
+    .todo { outline: 1.5px dashed #C98AA6; outline-offset: 4px; border-radius: 4px; }
+  </style>
+</head>
+<body class="bg-cream text-ink antialiased">
+
+  <!-- Reusable SVG symbols -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8F6D33" />
+        <stop offset=".45" stop-color="#E2C88E" />
+        <stop offset=".75" stop-color="#A9823F" />
+        <stop offset="1" stop-color="#D8BD84" />
+      </linearGradient>
+      <symbol id="i-wa" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8z" />
+        <path fill="currentColor" d="M9.1 7.6c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.8 1 1.5 1.7 2.1.6.5 1.2.8 1.6 1 .2.1.4 0 .5-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .3 0 1.1-.6 1.6-.5.5-1.4.8-2.2.6-1-.2-2.6-.8-4.1-2.2-1.6-1.5-2.4-3-2.7-4-.2-.9.2-1.9.8-2.5.2-.3.5-.4.7-.4z" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6" /><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 7v5l3 2" />
+      </symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6" /><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6" /><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" />
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+
+      <!-- Logo: DR Chaimae (redrawn) -->
+      <symbol id="logo-dr" viewBox="0 0 220 104">
+        <text x="110" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="500" font-size="62" letter-spacing="2" fill="currentColor">DR</text>
+        <text x="116" y="80" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="40" fill="currentColor">Chaimae</text>
+        <text x="110" y="97" text-anchor="middle" font-family="Jost, sans-serif" font-weight="500" font-size="8.6" letter-spacing="3.2" fill="currentColor">MÉDECINE ESTHÉTIQUE</text>
+      </symbol>
+
+      <!-- AC monogram (redrawn) -->
+      <symbol id="logo-ac" viewBox="0 0 200 200">
+        <path id="acArc" d="M28 104 A72 72 0 0 1 172 104" fill="none" />
+        <text font-family="Jost, sans-serif" font-weight="600" font-size="15" letter-spacing="1.5" fill="url(#goldGrad)">
+          <textPath href="#acArc" startOffset="50%" text-anchor="middle">Dr. Al-Idrissi Chaimae</textPath>
+        </text>
+        <text x="84" y="150" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="400" font-size="118" fill="url(#goldGrad)">A</text>
+        <text x="122" y="146" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="122" fill="url(#goldGrad)">C</text>
+        <path d="M30 116 A70 70 0 0 0 170 116" fill="none" stroke="url(#goldGrad)" stroke-width="3.2" stroke-linecap="round" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header id="top" class="sticky top-0 z-40 bg-cream/85 backdrop-blur border-b border-blush">
+    <div class="mx-auto max-w-7xl px-5 lg:px-8 h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="text-mauve shrink-0" aria-label="Dr Chaimae — Médecine Esthétique, accueil">
+        <svg class="h-14 w-auto" viewBox="0 0 220 104"><use href="#logo-dr" /></svg>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-9 text-[0.95rem] text-ink/80">
+        <div class="relative group">
+          <a href="#soins" class="py-7 inline-flex items-center gap-1 hover:text-mauve">Nos soins
+            <svg class="w-3 h-3 transition group-hover:rotate-180" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+          </a>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition absolute left-1/2 -translate-x-1/2 top-full w-[760px] bg-white rounded-2xl shadow-xl shadow-plum/10 border border-blush p-7 grid grid-cols-5 gap-6 text-sm">
+            <div><p class="eyebrow text-gold mb-3">Lasers</p><ul class="space-y-2"><li><a class="hover:text-mauve" href="#">Épilation laser</a></li><li><a class="hover:text-mauve" href="#">Laser CO2 fractionné</a></li><li><a class="hover:text-mauve" href="#">CoolPeel</a></li></ul></div>
+            <div><p class="eyebrow text-gold mb-3">Lifting</p><ul class="space-y-2"><li><a class="hover:text-mauve" href="#">HIFU</a></li><li><a class="hover:text-mauve" href="#">Plexr</a></li></ul></div>
+            <div><p class="eyebrow text-gold mb-3">Injections</p><ul class="space-y-2"><li><a class="hover:text-mauve" href="#">Toxine botulique</a></li><li><a class="hover:text-mauve" href="#">Acide hyaluronique</a></li><li><a class="hover:text-mauve" href="#">Skinboosters</a></li><li><a class="hover:text-mauve" href="#">Polynucléotides</a></li></ul></div>
+            <div><p class="eyebrow text-gold mb-3">Peau</p><ul class="space-y-2"><li><a class="hover:text-mauve" href="#">Peelings</a></li><li><a class="hover:text-mauve" href="#">Microneedling</a></li><li><a class="hover:text-mauve" href="#">PRP</a></li></ul></div>
+            <div><p class="eyebrow text-gold mb-3">Nutrition</p><ul class="space-y-2"><li><a class="hover:text-mauve" href="#">Consultation nutrition</a></li></ul></div>
+          </div>
+        </div>
+        <a href="#technologies" class="hover:text-mauve">Technologies</a>
+        <a href="#cabinet" class="hover:text-mauve">Le cabinet</a>
+        <a href="#contact" class="hover:text-mauve">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+212808627600" class="hidden md:inline-flex items-center gap-2 text-sm text-ink/70 hover:text-mauve">
+          <svg class="w-4 h-4"><use href="#i-phone" /></svg> 08 08 62 76 00
+        </a>
+        <a data-wa href="#" class="inline-flex items-center gap-2 rounded-full bg-mauve hover:bg-plum text-white text-sm font-medium px-5 py-2.5 transition">
+          <svg class="w-4 h-4"><use href="#i-wa" /></svg> Prendre RDV
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-petal to-cream">
+      <div class="absolute inset-0 dots [mask-image:radial-gradient(ellipse_at_80%_40%,black,transparent_65%)]"></div>
+      <div class="relative mx-auto max-w-7xl px-5 lg:px-8 pt-14 pb-20 lg:pt-20 lg:pb-28 grid lg:grid-cols-[1.1fr_1fr] gap-14 items-center">
+        <div class="reveal">
+          <p class="eyebrow text-gold">Médecine esthétique · Lasers médicaux · Nutrition</p>
+          <h1 class="mt-5 font-serif text-[2.9rem] leading-[1.05] sm:text-6xl lg:text-[4.4rem] text-ink">
+            Sublimer votre peau,<br /><em class="text-mauve font-normal">naturellement.</em>
+          </h1>
+          <p class="mt-6 text-lg text-ink/70 max-w-xl leading-relaxed">
+            Le Dr Chaimae Al-Idrissi vous accueille à Larache pour des soins esthétiques médicaux personnalisés : lasers de dernière génération, lifting sans chirurgie, injections et soins de la peau.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a data-wa href="#" class="inline-flex items-center gap-2.5 rounded-full bg-wa hover:brightness-95 text-white font-medium px-7 py-3.5 shadow-lg shadow-wa/20 transition">
+              <svg class="w-5 h-5"><use href="#i-wa" /></svg> Réserver sur WhatsApp
+            </a>
+            <a href="tel:+212677855625" class="inline-flex items-center gap-2.5 rounded-full border border-mauve/40 text-mauve hover:bg-mauve hover:text-white font-medium px-7 py-3.5 transition">
+              <svg class="w-5 h-5"><use href="#i-phone" /></svg> 06 77 85 56 25
+            </a>
+          </div>
+          <div class="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-ink/70">
+            <div class="flex items-center gap-2">
+              <span class="flex text-goldlight">
+                <svg class="w-4 h-4"><use href="#i-star" /></svg><svg class="w-4 h-4"><use href="#i-star" /></svg><svg class="w-4 h-4"><use href="#i-star" /></svg><svg class="w-4 h-4"><use href="#i-star" /></svg><svg class="w-4 h-4"><use href="#i-star" /></svg>
+              </span>
+              <span><strong class="text-ink">4,8/5</strong> sur Google</span>
+            </div>
+            <div class="flex items-center gap-2"><svg class="w-4 h-4 text-mauve"><use href="#i-pin" /></svg> Larache</div>
+            <div class="flex items-center gap-2"><svg class="w-4 h-4 text-mauve"><use href="#i-clock" /></svg> Lun – Ven · 10h – 19h</div>
+          </div>
+        </div>
+
+        <div class="reveal relative mx-auto w-full max-w-[480px]">
+          <div class="absolute -inset-6 rounded-full border border-goldlight/60"></div>
+          <div class="absolute -inset-12 rounded-full border border-blush"></div>
+          <div class="relative aspect-square rounded-full overflow-hidden shadow-2xl shadow-plum/20 ring-8 ring-white">
+            <img src="assets/portrait.jpg" alt="Dr Chaimae Al-Idrissi dans son cabinet" class="w-full h-full object-cover scale-[1.06]" />
+          </div>
+          <div class="absolute -left-4 sm:-left-10 bottom-10 bg-white/95 backdrop-blur rounded-2xl shadow-xl shadow-plum/10 px-5 py-4 flex items-center gap-3">
+            <span class="grid place-items-center w-10 h-10 rounded-full bg-blush text-mauve font-serif text-lg">4,8</span>
+            <div class="text-sm leading-tight"><p class="font-medium">Avis Google</p><p class="text-ink/60">12 avis patients</p></div>
+          </div>
+          <div class="hidden sm:block absolute -right-6 top-8 bg-white/95 backdrop-blur rounded-2xl shadow-xl shadow-plum/10 px-5 py-3.5 text-sm">
+            <p class="flex items-center gap-2 font-medium"><span data-open-dot class="w-2 h-2 rounded-full bg-wa"></span><span data-open-label>Ouvert</span></p>
+            <p class="text-ink/60">Sur rendez-vous</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS BAND ============ -->
+    <section class="border-y border-blush bg-white">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div><p class="font-serif text-4xl text-mauve">13</p><p class="text-sm text-ink/60 mt-1">soins médicaux</p></div>
+        <div><p class="font-serif text-4xl text-mauve">4</p><p class="text-sm text-ink/60 mt-1">plateformes de pointe</p></div>
+        <div><p class="font-serif text-4xl text-mauve">4,8★</p><p class="text-sm text-ink/60 mt-1">note Google</p></div>
+        <div><p class="font-serif text-4xl text-mauve">15K</p><p class="text-sm text-ink/60 mt-1">abonnés Instagram</p></div>
+      </div>
+    </section>
+
+    <!-- ============ NOS SOINS ============ -->
+    <section id="soins" class="py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="reveal max-w-2xl">
+          <p class="eyebrow text-gold">Nos soins</p>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Des expertises <em class="text-mauve">complémentaires</em>, une seule exigence : votre peau.</h2>
+        </div>
+
+        <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Lasers -->
+          <a href="#" class="reveal group relative rounded-3xl bg-gradient-to-br from-plum to-mauve text-white p-8 overflow-hidden lg:row-span-2 flex flex-col">
+            <div class="absolute inset-0 dots-light opacity-70"></div>
+            <div class="relative">
+              <span class="grid place-items-center w-12 h-12 rounded-full bg-white/15"><svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7z" /></svg></span>
+              <h3 class="mt-6 font-serif text-3xl">Lasers médicaux</h3>
+              <p class="mt-3 text-white/80 leading-relaxed">Des plateformes laser de dernière génération pour des traitements ciblés, sécurisés et adaptés à chaque phototype de peau.</p>
+            </div>
+            <ul class="relative mt-8 space-y-3 text-white/90">
+              <li class="flex items-center justify-between border-t border-white/20 pt-3">Épilation laser · Duetto MT <svg class="w-4 h-4 opacity-60 group-hover:translate-x-1 transition"><use href="#i-arrow" /></svg></li>
+              <li class="flex items-center justify-between border-t border-white/20 pt-3">Laser CO2 fractionné <svg class="w-4 h-4 opacity-60"><use href="#i-arrow" /></svg></li>
+              <li class="flex items-center justify-between border-t border-white/20 pt-3">CoolPeel <svg class="w-4 h-4 opacity-60"><use href="#i-arrow" /></svg></li>
+            </ul>
+            <span class="relative mt-auto pt-10 inline-flex items-center gap-2 text-sm text-goldlight">Découvrir <svg class="w-4 h-4"><use href="#i-arrow" /></svg></span>
+          </a>
+
+          <!-- Lifting -->
+          <a href="#" class="reveal group rounded-3xl bg-petal border border-blush p-8 hover:shadow-xl hover:shadow-plum/10 hover:-translate-y-1 transition">
+            <span class="grid place-items-center w-12 h-12 rounded-full bg-white text-mauve"><svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 20V6M6 11l6-6 6 6M5 20h14" /></svg></span>
+            <h3 class="mt-6 font-serif text-2xl">Lifting sans chirurgie</h3>
+            <p class="mt-2 text-ink/65 text-[0.95rem] leading-relaxed">Retendre les tissus et corriger le relâchement cutané, sans bistouri.</p>
+            <p class="mt-5 text-sm text-mauve">HIFU · Plexr</p>
+          </a>
+
+          <!-- Injections -->
+          <a href="#" class="reveal group rounded-3xl bg-petal border border-blush p-8 hover:shadow-xl hover:shadow-plum/10 hover:-translate-y-1 transition">
+            <span class="grid place-items-center w-12 h-12 rounded-full bg-white text-mauve"><svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM14 8l2 2M11 11l2 2" /></svg></span>
+            <h3 class="mt-6 font-serif text-2xl">Injections esthétiques</h3>
+            <p class="mt-2 text-ink/65 text-[0.95rem] leading-relaxed">Un résultat harmonieux et reposé, dans le respect de vos expressions.</p>
+            <p class="mt-5 text-sm text-mauve">Botox · Acide hyaluronique · Skinboosters · Polynucléotides</p>
+          </a>
+
+          <!-- Peau -->
+          <a href="#" class="reveal group rounded-3xl bg-petal border border-blush p-8 hover:shadow-xl hover:shadow-plum/10 hover:-translate-y-1 transition">
+            <span class="grid place-items-center w-12 h-12 rounded-full bg-white text-mauve"><svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 2.7S6 9.3 6 14a6 6 0 0 0 12 0c0-4.7-6-11.3-6-11.3z" /></svg></span>
+            <h3 class="mt-6 font-serif text-2xl">Qualité de peau</h3>
+            <p class="mt-2 text-ink/65 text-[0.95rem] leading-relaxed">Stimuler la réparation naturelle de la peau et du cuir chevelu.</p>
+            <p class="mt-5 text-sm text-mauve">Peelings · Microneedling · PRP</p>
+          </a>
+
+          <!-- Nutrition -->
+          <a href="#" class="reveal group rounded-3xl bg-petal border border-blush p-8 hover:shadow-xl hover:shadow-plum/10 hover:-translate-y-1 transition">
+            <span class="grid place-items-center w-12 h-12 rounded-full bg-white text-mauve"><svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.1-6" /></svg></span>
+            <h3 class="mt-6 font-serif text-2xl">Nutrition</h3>
+            <p class="mt-2 text-ink/65 text-[0.95rem] leading-relaxed">Une approche globale : la beauté de la peau commence aussi dans l'assiette.</p>
+            <p class="mt-5 text-sm text-mauve">Consultation nutrition</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VOS BESOINS ============ -->
+    <section class="py-20 bg-petal relative overflow-hidden">
+      <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full dots opacity-60"></div>
+      <div class="relative mx-auto max-w-7xl px-5 lg:px-8 grid lg:grid-cols-[0.8fr_1.2fr] gap-12 items-center">
+        <div class="reveal">
+          <p class="eyebrow text-gold">Vos besoins</p>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Qu'aimeriez-vous <em class="text-mauve">améliorer</em> ?</h2>
+          <p class="mt-5 text-ink/65 leading-relaxed">Choisissez votre préoccupation, nous vous orientons vers les soins adaptés. Le traitement définitif est toujours décidé lors de la consultation.</p>
+        </div>
+        <div class="reveal flex flex-wrap gap-3">
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Rides & ridules</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">Botox · HIFU · CO2</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Taches pigmentaires</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">TCA · CoolPeel</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Cicatrices d'acné</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">CO2 · Microneedling</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Vergetures</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">Laser CO2</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Relâchement du visage</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">HIFU</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Paupières tombantes</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">Plexr</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Pilosité indésirable</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">Épilation laser</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Perte de volume</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">Acide hyaluronique</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Teint terne & déshydraté</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">Skinboosters · AHA</span></a>
+          <a href="#" class="group inline-flex items-center gap-3 rounded-full bg-white border border-blush hover:border-mauve hover:text-mauve px-5 py-3 transition"><span>Chute de cheveux</span><span class="text-xs text-ink/45 group-hover:text-mauve/70">PRP</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LE DOCTEUR ============ -->
+    <section id="docteur" class="py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal relative">
+          <div class="rounded-[2rem] overflow-hidden aspect-[4/3] shadow-xl shadow-plum/10">
+            <img src="assets/bureau.jpg" alt="Bureau de consultation du Dr Chaimae Al-Idrissi" class="w-full h-full object-cover" />
+          </div>
+          <div class="absolute -bottom-10 -right-4 sm:-right-10 w-40 h-40 sm:w-48 sm:h-48 rounded-full bg-white shadow-xl shadow-plum/10 grid place-items-center p-5">
+            <svg viewBox="0 0 200 200" class="w-full h-full"><use href="#logo-ac" /></svg>
+          </div>
+        </div>
+
+        <div class="reveal relative">
+          <svg viewBox="0 0 200 200" class="absolute -top-16 -right-6 w-72 h-72 opacity-[0.07] pointer-events-none" aria-hidden="true"><use href="#logo-ac" /></svg>
+          <p class="eyebrow text-gold">Votre médecin</p>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Dr Chaimae <span class="gold-text">Al-Idrissi</span></h2>
+          <p class="mt-6 text-ink/70 leading-relaxed text-lg">
+            Une conviction guide chaque consultation : un beau résultat est un résultat <em class="font-serif text-xl text-mauve">naturel</em>. Chaque soin commence par une analyse personnalisée de votre peau, de votre visage et de vos attentes.
+          </p>
+          <p class="mt-4 text-ink/60 leading-relaxed todo px-1">
+            [Parcours, diplômes et formations du Dr — à compléter avec les informations du cabinet.]
+          </p>
+          <ul class="mt-8 grid sm:grid-cols-3 gap-4">
+            <li class="rounded-2xl bg-petal p-5"><p class="font-serif text-xl text-plum">Écoute</p><p class="text-sm text-ink/60 mt-1">Consultation et diagnostic personnalisés</p></li>
+            <li class="rounded-2xl bg-petal p-5"><p class="font-serif text-xl text-plum">Sécurité</p><p class="text-sm text-ink/60 mt-1">Dispositifs médicaux certifiés</p></li>
+            <li class="rounded-2xl bg-petal p-5"><p class="font-serif text-xl text-plum">Globalité</p><p class="text-sm text-ink/60 mt-1">Esthétique, lasers et nutrition</p></li>
+          </ul>
+          <a href="#cabinet" class="mt-8 inline-flex items-center gap-2 text-mauve font-medium hover:gap-3 transition-all">Découvrir le cabinet <svg class="w-4 h-4"><use href="#i-arrow" /></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECHNOLOGIES ============ -->
+    <section id="technologies" class="py-24 lg:py-28 bg-ink text-white relative overflow-hidden">
+      <div class="absolute inset-0 dots-light opacity-50 [mask-image:linear-gradient(to_bottom,black,transparent)]"></div>
+      <div class="relative mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="reveal flex flex-wrap items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="eyebrow text-goldlight">Nos technologies</p>
+            <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Des plateformes médicales <em class="text-rose">de référence</em>.</h2>
+          </div>
+          <a href="#" class="inline-flex items-center gap-2 text-goldlight hover:gap-3 transition-all">Tous nos équipements <svg class="w-4 h-4"><use href="#i-arrow" /></svg></a>
+        </div>
+
+        <div class="mt-14 grid lg:grid-cols-2 gap-6">
+          <!-- Duetto -->
+          <article class="reveal rounded-3xl bg-white/[0.04] border border-white/10 overflow-hidden grid sm:grid-cols-[1fr_1.1fr]">
+            <img src="assets/salle-laser.jpg" alt="Salle laser équipée du Duetto MT" class="w-full h-64 sm:h-full object-cover" />
+            <div class="p-8">
+              <p class="eyebrow text-goldlight">Quanta System</p>
+              <h3 class="mt-3 font-serif text-3xl">Duetto MT</h3>
+              <p class="mt-3 text-white/70 text-[0.95rem] leading-relaxed">Technologie mixte Alexandrite (755 nm) et Nd:YAG (1064 nm) émises simultanément, pour une épilation médicale durable sur tous les types de peau, des plus claires aux plus foncées.</p>
+              <div class="mt-6 flex gap-2 text-xs">
+                <span class="rounded-full border border-white/20 px-3 py-1">755 nm</span>
+                <span class="rounded-full border border-white/20 px-3 py-1">1064 nm</span>
+                <span class="rounded-full border border-white/20 px-3 py-1">Tous phototypes</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- SmartXide Punto -->
+          <article class="reveal rounded-3xl bg-white/[0.04] border border-white/10 overflow-hidden grid sm:grid-cols-[1fr_1.1fr]">
+            <div class="relative h-64 sm:h-full bg-gradient-to-br from-plum to-mauve overflow-hidden">
+              <!-- DOT pattern illustration (echoes the DEKA "Choisissez la forme de votre DOT" theme) -->
+              <svg viewBox="0 0 200 200" class="absolute inset-0 w-full h-full" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <g fill="#fff">
+                  <circle cx="40" cy="40" r="6" opacity=".9"/><circle cx="70" cy="40" r="6" opacity=".7"/><circle cx="100" cy="40" r="6" opacity=".5"/><circle cx="130" cy="40" r="6" opacity=".3"/><circle cx="160" cy="40" r="6" opacity=".15"/>
+                  <circle cx="40" cy="70" r="6" opacity=".7"/><circle cx="70" cy="70" r="6" opacity=".9"/><circle cx="100" cy="70" r="6" opacity=".7"/><circle cx="130" cy="70" r="6" opacity=".5"/><circle cx="160" cy="70" r="6" opacity=".3"/>
+                  <circle cx="40" cy="100" r="6" opacity=".5"/><circle cx="70" cy="100" r="6" opacity=".7"/><circle cx="100" cy="100" r="9" opacity="1"/><circle cx="130" cy="100" r="6" opacity=".7"/><circle cx="160" cy="100" r="6" opacity=".5"/>
+                  <circle cx="40" cy="130" r="6" opacity=".3"/><circle cx="70" cy="130" r="6" opacity=".5"/><circle cx="100" cy="130" r="6" opacity=".7"/><circle cx="130" cy="130" r="6" opacity=".9"/><circle cx="160" cy="130" r="6" opacity=".7"/>
+                  <circle cx="40" cy="160" r="6" opacity=".15"/><circle cx="70" cy="160" r="6" opacity=".3"/><circle cx="100" cy="160" r="6" opacity=".5"/><circle cx="130" cy="160" r="6" opacity=".7"/><circle cx="160" cy="160" r="6" opacity=".9"/>
+                </g>
+              </svg>
+              <p class="absolute bottom-5 left-6 font-serif italic text-white/90 text-xl">CO₂ · 10 600 nm</p>
+            </div>
+            <div class="p-8">
+              <p class="eyebrow text-goldlight">DEKA</p>
+              <h3 class="mt-3 font-serif text-3xl">SmartXide Punto</h3>
+              <p class="mt-3 text-white/70 text-[0.95rem] leading-relaxed">Laser CO2 fractionné de référence, avec technologie exclusive PSD et fonction SmartStack : cicatrices d'acné, vergetures, rides marquées, pores dilatés et fermeté de la peau.</p>
+              <div class="mt-6 flex flex-wrap gap-2 text-xs">
+                <span class="rounded-full border border-white/20 px-3 py-1">Technologie PSD</span>
+                <span class="rounded-full border border-white/20 px-3 py-1">SmartStack 1–5</span>
+                <span class="rounded-full border border-white/20 px-3 py-1">CoolPeel</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="reveal mt-6 grid sm:grid-cols-2 gap-6">
+          <div class="rounded-3xl border border-white/10 p-7 flex gap-5 items-start">
+            <span class="font-serif text-4xl text-goldlight leading-none">03</span>
+            <div><h3 class="font-serif text-2xl">HIFU</h3><p class="mt-2 text-white/65 text-sm leading-relaxed">Ultrasons focalisés de haute intensité : un lifting médical non chirurgical, sans éviction sociale.</p></div>
+          </div>
+          <div class="rounded-3xl border border-white/10 p-7 flex gap-5 items-start">
+            <span class="font-serif text-4xl text-goldlight leading-none">04</span>
+            <div><h3 class="font-serif text-2xl">Plexr</h3><p class="mt-2 text-white/65 text-sm leading-relaxed">Énergie plasma pour une rétraction cutanée précise, sans incision : paupières, ridules péri-buccales, pattes d'oie.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COOLPEEL ============ -->
+    <section class="py-24 lg:py-28 bg-gradient-to-br from-blush via-petal to-cream relative overflow-hidden">
+      <div class="absolute left-0 top-0 w-1/2 h-full dots opacity-50 [mask-image:linear-gradient(to_right,black,transparent)]"></div>
+      <div class="relative mx-auto max-w-5xl px-5 lg:px-8 text-center reveal">
+        <p class="eyebrow text-gold">Soin signature</p>
+        <h2 class="mt-5 font-sans font-light text-6xl sm:text-7xl tracking-tight">
+          <span class="font-semibold text-[#14A9C4]">cool</span><span class="text-[#14A9C4]">peel</span>
+        </h2>
+        <p class="mt-6 font-serif text-3xl sm:text-4xl leading-snug">Les bienfaits du laser CO2,<br class="hidden sm:block" /> <em class="text-mauve">avec une récupération minimale.</em></p>
+        <p class="mt-6 max-w-2xl mx-auto text-ink/65 leading-relaxed">Une impulsion courte à haute puissance et un mode d'émission aléatoire ciblent la couche superficielle de la peau : texture affinée, teint unifié, éclat retrouvé, et un retour rapide à vos activités.</p>
+
+        <div class="mt-10 flex flex-wrap items-center justify-center gap-4 text-sm">
+          <span class="rounded-full bg-white px-5 py-2.5 shadow-sm"><strong class="text-plum">H</strong>igh<strong class="text-plum">P</strong>ulse</span>
+          <span class="text-2xl text-mauve">+</span>
+          <span class="rounded-full bg-white px-5 py-2.5 shadow-sm"><strong class="text-plum">R</strong>andomized<strong class="text-plum">M</strong>icro<strong class="text-plum">S</strong>pot</span>
+          <span class="text-2xl text-mauve">=</span>
+          <span class="rounded-full bg-[#14A9C4] text-white px-5 py-2.5 shadow-sm font-medium">CoolPeel</span>
+        </div>
+
+        <div class="mt-10 flex flex-wrap justify-center gap-3">
+          <a href="#" class="inline-flex items-center gap-2 rounded-full bg-mauve hover:bg-plum text-white font-medium px-7 py-3.5 transition">En savoir plus <svg class="w-4 h-4"><use href="#i-arrow" /></svg></a>
+          <a data-wa data-wa-text="Bonjour Dr Chaimae, je souhaite des informations sur le soin CoolPeel." href="#" class="inline-flex items-center gap-2 rounded-full border border-mauve/40 text-mauve hover:bg-white font-medium px-7 py-3.5 transition"><svg class="w-4 h-4"><use href="#i-wa" /></svg> Poser une question</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LE CABINET ============ -->
+    <section id="cabinet" class="py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="reveal flex flex-wrap items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="eyebrow text-gold">Le cabinet</p>
+            <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Un lieu pensé pour votre <em class="text-mauve">confort</em>.</h2>
+          </div>
+          <p class="text-ink/60 max-w-sm">Accessible aux personnes à mobilité réduite · Parking accessible · Sur rendez-vous</p>
+        </div>
+
+        <div class="reveal mt-12 grid grid-cols-2 lg:grid-cols-4 lg:grid-rows-2 gap-4 lg:h-[560px]">
+          <figure class="col-span-2 lg:row-span-2 relative rounded-3xl overflow-hidden group">
+            <img src="assets/accueil.jpg" alt="Espace d'accueil du cabinet" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
+            <figcaption class="absolute left-5 bottom-5 rounded-full bg-white/90 backdrop-blur px-4 py-1.5 text-sm">L'accueil</figcaption>
+          </figure>
+          <figure class="relative rounded-3xl overflow-hidden group aspect-square lg:aspect-auto">
+            <img src="assets/facade.jpg" alt="Façade du cabinet à Larache" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
+            <figcaption class="absolute left-4 bottom-4 rounded-full bg-white/90 backdrop-blur px-3 py-1 text-xs">La façade</figcaption>
+          </figure>
+          <figure class="relative rounded-3xl overflow-hidden group aspect-square lg:aspect-auto">
+            <img src="assets/salle-soins-1.jpg" alt="Salle de soins" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
+            <figcaption class="absolute left-4 bottom-4 rounded-full bg-white/90 backdrop-blur px-3 py-1 text-xs">Salle de soins</figcaption>
+          </figure>
+          <figure class="relative rounded-3xl overflow-hidden group aspect-square lg:aspect-auto">
+            <img src="assets/bureau.jpg" alt="Bureau de consultation" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
+            <figcaption class="absolute left-4 bottom-4 rounded-full bg-white/90 backdrop-blur px-3 py-1 text-xs">Consultation</figcaption>
+          </figure>
+          <figure class="relative rounded-3xl overflow-hidden group aspect-square lg:aspect-auto">
+            <img src="assets/salle-laser.jpg" alt="Salle laser" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
+            <figcaption class="absolute left-4 bottom-4 rounded-full bg-white/90 backdrop-blur px-3 py-1 text-xs">Salle laser</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="py-24 bg-petal">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8 grid lg:grid-cols-[0.8fr_1.2fr] gap-12">
+        <div class="reveal">
+          <p class="eyebrow text-gold">Questions fréquentes</p>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Vous vous <em class="text-mauve">demandez</em>…</h2>
+          <p class="mt-5 text-ink/65">Une autre question ? Écrivez-nous, nous vous répondons rapidement.</p>
+          <a data-wa href="#" class="mt-6 inline-flex items-center gap-2 rounded-full bg-wa text-white font-medium px-6 py-3"><svg class="w-4 h-4"><use href="#i-wa" /></svg> Nous écrire</a>
+        </div>
+        <div class="reveal divide-y divide-rose/25 border-y border-rose/25">
+          <details class="group py-5" open>
+            <summary class="flex cursor-pointer items-center justify-between gap-6 font-serif text-2xl">Une consultation est-elle nécessaire avant un soin ?<span class="faq-plus text-mauve text-3xl font-sans font-light transition">+</span></summary>
+            <p class="mt-3 text-ink/65 leading-relaxed">Oui. Chaque prise en charge commence par une consultation médicale : analyse de votre peau, de vos antécédents et de vos attentes, afin de vous proposer le soin le plus adapté et le plus sûr.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 font-serif text-2xl">Quels sont vos tarifs ?<span class="faq-plus text-mauve text-3xl font-sans font-light transition">+</span></summary>
+            <p class="mt-3 text-ink/65 leading-relaxed">Les tarifs dépendent du soin, de la zone traitée et du nombre de séances. Ils vous sont communiqués lors de la consultation ou sur simple demande par WhatsApp.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 font-serif text-2xl">L'épilation laser convient-elle aux peaux mates et foncées ?<span class="faq-plus text-mauve text-3xl font-sans font-light transition">+</span></summary>
+            <p class="mt-3 text-ink/65 leading-relaxed">Oui. Le Duetto MT associe l'Alexandrite et le Nd:YAG, une longueur d'onde adaptée aux peaux mates et foncées. Les paramètres sont réglés selon votre phototype.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 font-serif text-2xl">Pourrai-je reprendre mes activités après la séance ?<span class="faq-plus text-mauve text-3xl font-sans font-light transition">+</span></summary>
+            <p class="mt-3 text-ink/65 leading-relaxed">Cela dépend du soin. Le HIFU, le CoolPeel ou le peeling aux acides de fruits permettent une reprise rapide. Les traitements plus intensifs, comme le laser CO2 fractionné, peuvent nécessiter quelques jours de récupération. Le médecin vous en informe à l'avance.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 font-serif text-2xl">Comment prendre rendez-vous ?<span class="faq-plus text-mauve text-3xl font-sans font-light transition">+</span></summary>
+            <p class="mt-3 text-ink/65 leading-relaxed">Par WhatsApp au 06 77 85 56 25 ou par téléphone au 08 08 62 76 00, du lundi au vendredi de 10h à 19h.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="relative overflow-hidden bg-gradient-to-r from-plum to-mauve text-white">
+      <div class="absolute inset-0 dots-light opacity-60"></div>
+      <div class="relative mx-auto max-w-7xl px-5 lg:px-8 py-16 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+        <div>
+          <h2 class="font-serif text-4xl sm:text-5xl">Prête à prendre soin de vous ?</h2>
+          <p class="mt-3 text-white/80">Réservez votre consultation en quelques secondes.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a data-wa href="#" class="inline-flex items-center gap-2 rounded-full bg-white text-plum font-medium px-7 py-3.5 hover:bg-blush transition"><svg class="w-5 h-5 text-wa"><use href="#i-wa" /></svg> WhatsApp</a>
+          <a href="tel:+212808627600" class="inline-flex items-center gap-2 rounded-full border border-white/50 font-medium px-7 py-3.5 hover:bg-white/10 transition"><svg class="w-5 h-5"><use href="#i-phone" /></svg> Appeler</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="py-24 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8 grid lg:grid-cols-[1fr_1.3fr] gap-10">
+        <div class="reveal">
+          <p class="eyebrow text-gold">Contact</p>
+          <h2 class="mt-4 font-serif text-4xl sm:text-5xl leading-tight">Nous <em class="text-mauve">trouver</em></h2>
+
+          <div class="mt-10 space-y-7">
+            <div class="flex gap-4">
+              <span class="grid place-items-center w-11 h-11 shrink-0 rounded-full bg-blush text-mauve"><svg class="w-5 h-5"><use href="#i-pin" /></svg></span>
+              <div><p class="font-medium">Adresse</p><p class="text-ink/65">Villa 35, Lot Chaabane 1<br />Larache, Maroc</p></div>
+            </div>
+            <div class="flex gap-4">
+              <span class="grid place-items-center w-11 h-11 shrink-0 rounded-full bg-blush text-mauve"><svg class="w-5 h-5"><use href="#i-phone" /></svg></span>
+              <div><p class="font-medium">Téléphone</p><p class="text-ink/65"><a class="hover:text-mauve" href="tel:+212808627600">08 08 62 76 00</a><br /><a class="hover:text-mauve" href="tel:+212677855625">06 77 85 56 25</a> <span class="text-xs text-wa">· WhatsApp</span></p></div>
+            </div>
+            <div class="flex gap-4">
+              <span class="grid place-items-center w-11 h-11 shrink-0 rounded-full bg-blush text-mauve"><svg class="w-5 h-5"><use href="#i-clock" /></svg></span>
+              <div class="flex-1">
+                <p class="font-medium flex items-center gap-3">Horaires
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-petal px-2.5 py-0.5 text-xs"><span data-open-dot class="w-1.5 h-1.5 rounded-full bg-wa"></span><span data-open-label>Ouvert</span></span>
+                </p>
+                <dl class="mt-2 grid grid-cols-[auto_1fr] gap-x-8 gap-y-1 text-ink/65 text-[0.95rem]">
+                  <dt>Lundi – Vendredi</dt><dd>10h00 – 19h00</dd>
+                  <dt>Samedi – Dimanche</dt><dd>Fermé</dd>
+                </dl>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="grid place-items-center w-11 h-11 shrink-0 rounded-full bg-blush text-mauve"><svg class="w-5 h-5"><use href="#i-ig" /></svg></span>
+              <div><p class="font-medium">Instagram</p><a href="https://www.instagram.com/docchaimae/" target="_blank" rel="noopener" class="text-ink/65 hover:text-mauve">@docchaimae</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal rounded-3xl overflow-hidden border border-blush shadow-xl shadow-plum/5 min-h-[420px] relative">
+          <iframe
+            title="Plan d'accès au cabinet du Dr Chaimae Al-Idrissi"
+            src="https://www.google.com/maps?q=35.1650532,-6.1445029&z=16&output=embed"
+            class="absolute inset-0 w-full h-full" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <a href="https://maps.app.goo.gl/tAXJtiT41fc5AoLv8" target="_blank" rel="noopener" class="absolute right-4 bottom-4 inline-flex items-center gap-2 rounded-full bg-white shadow-lg px-5 py-2.5 text-sm font-medium text-plum hover:bg-petal">
+            <svg class="w-4 h-4"><use href="#i-pin" /></svg> Itinéraire
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-ink text-white/70 pb-24 lg:pb-0">
+    <div class="mx-auto max-w-7xl px-5 lg:px-8 py-16 grid sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr] gap-10">
+      <div class="flex items-start gap-5">
+        <svg viewBox="0 0 200 200" class="w-24 h-24 shrink-0"><use href="#logo-ac" /></svg>
+        <div>
+          <svg class="h-14 w-auto text-white" viewBox="0 0 220 104"><use href="#logo-dr" /></svg>
+          <p class="mt-3 text-sm leading-relaxed">Cabinet de médecine esthétique, lasers médicaux et nutrition à Larache.</p>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow text-goldlight mb-4">Soins</p>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white">Lasers médicaux</a></li>
+          <li><a href="#" class="hover:text-white">Lifting sans chirurgie</a></li>
+          <li><a href="#" class="hover:text-white">Injections esthétiques</a></li>
+          <li><a href="#" class="hover:text-white">Qualité de peau</a></li>
+          <li><a href="#" class="hover:text-white">Nutrition</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow text-goldlight mb-4">Cabinet</p>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#technologies" class="hover:text-white">Technologies</a></li>
+          <li><a href="#cabinet" class="hover:text-white">Le cabinet</a></li>
+          <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          <li><a href="#" class="hover:text-white">Mentions légales</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow text-goldlight mb-4">Horaires</p>
+        <p class="text-sm">Lun – Ven : 10h – 19h<br />Sam – Dim : fermé</p>
+        <a href="https://www.instagram.com/docchaimae/" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-sm hover:text-white"><svg class="w-5 h-5"><use href="#i-ig" /></svg> @docchaimae</a>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8 py-6 text-xs text-white/45 flex flex-wrap justify-between gap-3">
+        <p>© 2026 Dr Chaimae Al-Idrissi — Médecine Esthétique. Tous droits réservés.</p>
+        <p>Les résultats peuvent varier d'une personne à l'autre.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp (desktop) -->
+  <a data-wa href="#" aria-label="Contacter le cabinet sur WhatsApp" class="hidden lg:grid fixed right-6 bottom-6 z-50 w-14 h-14 place-items-center rounded-full bg-wa text-white shadow-xl shadow-wa/30 hover:scale-105 transition">
+    <svg class="w-7 h-7"><use href="#i-wa" /></svg>
+    <span class="absolute inset-0 rounded-full bg-wa animate-ping opacity-20"></span>
+  </a>
+
+  <!-- Sticky bottom bar (mobile) -->
+  <div class="lg:hidden fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 p-3 bg-white/95 backdrop-blur border-t border-blush">
+    <a href="tel:+212808627600" class="inline-flex items-center justify-center gap-2 rounded-full border border-mauve/40 text-mauve font-medium py-3"><svg class="w-5 h-5"><use href="#i-phone" /></svg> Appeler</a>
+    <a data-wa href="#" class="inline-flex items-center justify-center gap-2 rounded-full bg-wa text-white font-medium py-3"><svg class="w-5 h-5"><use href="#i-wa" /></svg> WhatsApp</a>
+  </div>
+
+  <script>
+    // WhatsApp links with pre-filled message
+    const WA_NUMBER = '212677855625';
+    const WA_DEFAULT = 'Bonjour Dr Chaimae, je souhaite prendre rendez-vous.';
+    document.querySelectorAll('[data-wa]').forEach((a) => {
+      const text = a.dataset.waText || WA_DEFAULT;
+      a.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    });
+
+    // Live open/closed status (Africa/Casablanca, Mon–Fri 10:00–19:00)
+    (function () {
+      const parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Africa/Casablanca', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false,
+      }).formatToParts(new Date());
+      const get = (t) => parts.find((p) => p.type === t).value;
+      const day = get('weekday');
+      const mins = parseInt(get('hour'), 10) * 60 + parseInt(get('minute'), 10);
+      const open = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].includes(day) && mins >= 600 && mins < 1140;
+      document.querySelectorAll('[data-open-label]').forEach((el) => (el.textContent = open ? 'Ouvert maintenant' : 'Fermé actuellement'));
+      document.querySelectorAll('[data-open-dot]').forEach((el) => {
+        el.classList.toggle('bg-wa', open);
+        el.classList.toggle('bg-rose', !open);
+      });
+    })();
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  </script>
+</body>
+</html>
