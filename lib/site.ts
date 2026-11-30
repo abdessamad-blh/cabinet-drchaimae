@@ -8,8 +8,8 @@ export const site = {
   tagline: 'Médecine esthétique · Lasers médicaux · Nutrition',
   description:
     'Cabinet de médecine esthétique, lasers médicaux et nutrition à Larache. Épilation laser, laser CO2, CoolPeel, HIFU, Plexr, injections, peelings, microneedling et PRP.',
-  // Netlify sets URL at build time (e.g. https://drchaimae.netlify.app). NEXT_PUBLIC_SITE_URL overrides it.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? process.env.URL ?? 'https://drchaimae.netlify.app',
+  // NEXT_PUBLIC_SITE_URL overrides; Netlify's URL is used when building on Netlify.
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? process.env.URL ?? 'https://drchaimae1.netlify.app',
 
   address: {
     street: 'Villa 35, Lot Chaabane 1',

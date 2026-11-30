@@ -20,6 +20,7 @@ export default function Header() {
   const isActive = (href: string) => pathname === href || (href !== '/' && pathname.startsWith(href));
 
   return (
+    <>
     <header className="sticky top-0 z-40 border-b border-blush bg-cream/85 backdrop-blur">
       <div className="container-site flex h-20 items-center justify-between gap-6">
         <Link href="/" className="shrink-0 text-mauve" aria-label="Accueil">
@@ -86,10 +87,12 @@ export default function Header() {
           </button>
         </div>
       </div>
+    </header>
 
-      {/* Mobile menu */}
+      {/* Mobile menu — rendered outside <header>: its backdrop-filter would otherwise
+          become the containing block for this fixed element and collapse it to 0 height. */}
       {open && (
-        <div id="mobile-menu" className="fixed inset-x-0 bottom-0 top-20 overflow-y-auto bg-cream lg:hidden">
+        <div id="mobile-menu" className="fixed inset-x-0 bottom-0 top-20 z-40 overflow-y-auto bg-cream lg:hidden">
           <nav className="container-site py-8" aria-label="Navigation mobile">
             <Link href="/" className="block border-b border-blush py-4 font-serif text-2xl">
               Accueil
@@ -129,6 +132,6 @@ export default function Header() {
           </nav>
         </div>
       )}
-    </header>
+    </>
   );
 }

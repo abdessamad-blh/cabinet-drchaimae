@@ -24,6 +24,12 @@
   html {
     scroll-behavior: smooth;
   }
+  /* Decorative elements bleed past the edges; clip them so the page is never wider
+     than the screen (prevents pinch-zoom-out revealing blank space). `clip` keeps sticky working. */
+  html,
+  body {
+    overflow-x: clip;
+  }
   body {
     @apply bg-cream text-ink antialiased font-sans;
   }
